@@ -75,7 +75,9 @@ struct HomeView: View {
             }
         }
         .navigationTitle("")
-        .didApp(perform: onReady)
+        .onFirstDidAppear {
+          onReady()
+        }
     }
 }
 
