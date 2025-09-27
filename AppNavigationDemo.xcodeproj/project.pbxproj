@@ -6,13 +6,34 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		32E151E02E876A0C006438B2 /* FlowStacksMultipleRoutes in Frameworks */ = {isa = PBXBuildFile; productRef = 32E151DF2E876A0C006438B2 /* FlowStacksMultipleRoutes */; };
+		32E151E22E876A0F006438B2 /* FlowStacksSingleStack in Frameworks */ = {isa = PBXBuildFile; productRef = 32E151E12E876A0F006438B2 /* FlowStacksSingleStack */; };
+		32E151E42E876A13006438B2 /* FlowStacksTabView in Frameworks */ = {isa = PBXBuildFile; productRef = 32E151E32E876A13006438B2 /* FlowStacksTabView */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		32E151C92E87691D006438B2 /* AppNavigationDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AppNavigationDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		32E151DD2E8769D1006438B2 /* Exceptions for "AppNavigationDemo" folder in "AppNavigationDemo" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				FlowStacksMultipleRoutes,
+				FlowStacksSingleStack,
+				FlowStacksTabView,
+			);
+			target = 32E151C82E87691D006438B2 /* AppNavigationDemo */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		32E151CB2E87691D006438B2 /* AppNavigationDemo */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				32E151DD2E8769D1006438B2 /* Exceptions for "AppNavigationDemo" folder in "AppNavigationDemo" target */,
+			);
 			path = AppNavigationDemo;
 			sourceTree = "<group>";
 		};
@@ -23,6 +44,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				32E151E22E876A0F006438B2 /* FlowStacksSingleStack in Frameworks */,
+				32E151E02E876A0C006438B2 /* FlowStacksMultipleRoutes in Frameworks */,
+				32E151E42E876A13006438B2 /* FlowStacksTabView in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -33,6 +57,7 @@
 			isa = PBXGroup;
 			children = (
 				32E151CB2E87691D006438B2 /* AppNavigationDemo */,
+				32E151DE2E876A0C006438B2 /* Frameworks */,
 				32E151CA2E87691D006438B2 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +68,13 @@
 				32E151C92E87691D006438B2 /* AppNavigationDemo.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		32E151DE2E876A0C006438B2 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -65,6 +97,9 @@
 			);
 			name = AppNavigationDemo;
 			packageProductDependencies = (
+				32E151DF2E876A0C006438B2 /* FlowStacksMultipleRoutes */,
+				32E151E12E876A0F006438B2 /* FlowStacksSingleStack */,
+				32E151E32E876A13006438B2 /* FlowStacksTabView */,
 			);
 			productName = AppNavigationDemo;
 			productReference = 32E151C92E87691D006438B2 /* AppNavigationDemo.app */;
@@ -94,6 +129,9 @@
 			);
 			mainGroup = 32E151C02E87691D006438B2;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				32E151D72E876979006438B2 /* XCLocalSwiftPackageReference "FlowStacksMultipleRoutes" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 32E151CA2E87691D006438B2 /* Products */;
 			projectDirPath = "";
@@ -324,6 +362,28 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		32E151D72E876979006438B2 /* XCLocalSwiftPackageReference "FlowStacksMultipleRoutes" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = FlowStacksMultipleRoutes;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		32E151DF2E876A0C006438B2 /* FlowStacksMultipleRoutes */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FlowStacksMultipleRoutes;
+		};
+		32E151E12E876A0F006438B2 /* FlowStacksSingleStack */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FlowStacksSingleStack;
+		};
+		32E151E32E876A13006438B2 /* FlowStacksTabView */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FlowStacksTabView;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 32E151C12E87691D006438B2 /* Project object */;
 }
